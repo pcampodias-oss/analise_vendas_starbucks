@@ -59,7 +59,7 @@ Os cabeçalhos das colunas e os valores categóricos foram traduzidos do inglês
   * **Booleanos:** `True` $\rightarrow$ `Sim`, `False` $\rightarrow$ `Não`
 
 ### 2. Modelagem de Dados (Esquema Estrela / Star Schema)
-Após a leitura do arquivo `.csv` para análise exploratória, os dados foram modelados e separados em tabelas **Fato** e **Dimensões**:
+Separação dos campos em esquema conceitual. Não foi de fato desenhado o modelo, pois não utilizamos consulta em banco de dados para a análise com Python.
 
 * **Fato Pedido:** `id_cliente`, `id_pedido`, `data_pedido`, `hora_pedido`, `id_canal_pedido`, `tamanho_carrinho`, `numero_personalizacoes`, `gasto_total`, `tempo_atendimento_min`, `id_categoria_bebida`, `possui_alimento`, `pedido_antecipado`
 * **Dimensão Cliente:** `id_cliente`, `faixa_etaria_cliente`, `genero_cliente`, `membro_programa_fidelidade`, `satisfacao_cliente`

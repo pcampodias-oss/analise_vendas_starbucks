@@ -232,3 +232,7 @@ print(indice_cliente)
 * **Localização e endereços:** Google Maps (Diretório Oficial de Lojas Starbucks).
 * **Estatísticas de distribuição por estado (2025–2026):** Relatórios de inteligência de localização da *ScrapeHero*, *xMap* e *World Population Review*.
 * **Histórico e lojas icônicas:** *Starbucks Stories / Starbucks Reserve* e registros públicos da Wikipédia (*Starbucks Reserve Roastery Seattle*).
+
+## Observação
+Parte do código em Python para tratamento e consulta dos dados foram gerados por IA, de forma supervisionada. 
+

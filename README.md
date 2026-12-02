@@ -1,6 +1,6 @@
 # ☕ Análise de Dados em Python – Vendas da Starbucks
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 ![Dados](https://img.shields.io/badge/Registros-100.000-orange)
 
@@ -136,7 +136,11 @@ print(total_vendas_por_regiao)
 
 > 💡 **Insight:** As lojas da **região Oeste** dos Estados Unidos tiveram o melhor resultado em vendas. O resultado se justifica pela maior densidade de lojas da Starbucks no país, liderada pela Califórnia (com mais de 3.000 unidades) e por Washington, estado onde a rede foi fundada.
 
-*(Nota: Caso deseje exibir o mapa da Região Oeste no GitHub, salve a imagem no repositório — ex: `assets/mapa_oeste_eua.png` — e utilize `![Região Oeste dos EUA](assets/mapa_oeste_eua.png)`)*
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/8941cdb7-90e7-419c-a585-0a0bb8963179" />
+
+ Figura 1 - Região Oeste dos EUA com as maiores lojas da Starbucks. 
+ Fonte: Google Maps, imagem gerada por IA.
+
 
 ---
 
